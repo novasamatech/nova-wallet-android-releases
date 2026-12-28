@@ -578,5 +578,10 @@
         "version": "11.3.0",
         "severity": "Normal",
         "time": "2026-11-20T09:58:50Z"
+    },
+    {
+        "version": "11.4.0",
+        "severity": "Critical",
+        "time": "2026-12-28T08:26:46Z"
     }
 ]
